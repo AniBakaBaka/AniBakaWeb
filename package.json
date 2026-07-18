@@ -1,0 +1,31 @@
+{
+  "name": "anibaka-developer-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AniBaka developer documentation powered by VitePress.",
+  "license": "GPL-3.0-only",
+  "homepage": "https://docs.anibaka.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AniBakaBaka/AniBakaWeb.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AniBakaBaka/AniBakaWeb/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "deploy:worker": "npm run docs:build && wrangler deploy",
+    "check": "npm run docs:build"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.40",
+    "wrangler": "^4.112.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

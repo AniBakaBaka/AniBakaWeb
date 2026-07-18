@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "anibaka-docs",
+  "compatibility_date": "2026-07-18",
+  "routes": [
+    {
+      "pattern": "docs.anibaka.com",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "./docs/.vitepress/dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
